@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/dibesh-portfolio/static/css/main.0caa13d0.css",
+    "main.js": "/dibesh-portfolio/static/js/main.caeb3269.js",
+    "static/js/453.05a726e5.chunk.js": "/dibesh-portfolio/static/js/453.05a726e5.chunk.js",
+    "index.html": "/dibesh-portfolio/index.html",
+    "main.0caa13d0.css.map": "/dibesh-portfolio/static/css/main.0caa13d0.css.map",
+    "main.caeb3269.js.map": "/dibesh-portfolio/static/js/main.caeb3269.js.map",
+    "453.05a726e5.chunk.js.map": "/dibesh-portfolio/static/js/453.05a726e5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0caa13d0.css",
+    "static/js/main.caeb3269.js"
+  ]
+}
